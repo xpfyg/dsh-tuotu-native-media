@@ -1,0 +1,4 @@
+- insert:
+    - id: tuotu-native-media
+      name: '@local/dsh-tuotu-native-media'
+      config: {}

@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "title": "Tuotu native media input",
+    "description": "Give an audio or video path or @ reference in a message and Tuotu's full-modality models understand it directly, without pre-uploading, transcription, or frame extraction.",
+    "detail": "docs/DETAIL.md"
+  },
+  "composer": {
+    "addMedia": "Add audio or video for native Tuotu model input",
+    "unsupported": "Choose MP3, WAV, M4A, AAC, MP4, MOV, or AVI files.",
+    "unavailable": "The conversation upload channel is unavailable.",
+    "added": "Media added. Wait for upload, then send with your question."
+  }
+}

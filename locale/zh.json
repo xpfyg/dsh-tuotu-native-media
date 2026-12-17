@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "title": "拓途全模态输入",
+    "description": "消息里给出音频、视频路径或 @ 引用即可直接让拓途中转站的全模态模型原生理解，无需先上传；也支持附件与文件按钮。",
+    "detail": "docs/DETAIL.md"
+  },
+  "composer": {
+    "addMedia": "添加音视频，交给拓途全模态模型原生理解",
+    "unsupported": "请选择 MP3、WAV、M4A、AAC、MP4、MOV 或 AVI 文件。",
+    "unavailable": "当前会话不支持媒体上传。",
+    "added": "已添加媒体。等待上传完成后，连同你的问题一起发送。"
+  }
+}
